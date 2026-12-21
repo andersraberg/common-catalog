@@ -1,29 +1,32 @@
-
 [versions]
-junit = "6.0.1"
-mockito = "5.20.0"
-jacorb = "3.9"
 commons-math3 = "3.6.1"
 guava = "33.3.1-jre"
-
+jacorb = "3.9"
+junit = "6.0.1"
+mockito = "5.20.0"
 
 [plugins]
-sonarqube = { id = "org.sonarqube", version = "7.0.1.6134" }
-dependencyanalysis = { id = "com.autonomousapps.dependency-analysis",  version = "3.4.1" }
 build-health = { id = "com.autonomousapps.build-health", version = '3.21.0' }
-spotless = { id = "com.diffplug.spotless", version = "8.8.0" }
+dependencyanalysis = { id = "com.autonomousapps.dependency-analysis",  version = "3.4.1" }
+ospackage = { id = "com.netflix.nebula.ospackage", version = "14.0.3" }
+protobuf = { id = "com.google.protobuf", version = "0.10.1" }
+sonarqube = { id = "org.sonarqube", version = "7.0.1.6134" }
+spotless = { id = "com.diffplug.spotless", version = "8.12.0" }
 
 [libraries]
+commonsCollections ={ module = "org.apache.commons:commons-collections4", version = "4.4" }
+commonsLang = { module = "org.apache.commons:commons-lang3", version = "3.11" }
+commonsMath = { module = "org.apache.commons:commons-math3", version.ref = "commons-math3" }
+gson = { module = "com.google.code.gson:gson", version = "2.15.0" }
 guava = { module = "com.google.guava:guava", version.ref = "guava" }
+jacorb = { module = "org.jacorb:jacorb", version.ref = "jacorb" }
+jacorbIdlCompiler = { module = "org.jacorb:jacorb-idl-compiler", version.ref = "jacorb" }
+jacorbOmgApi = { module = "org.jacorb:jacorb-omgapi", version.ref = "jacorb" }
+jfreechart = { module = "org.jfree:jfreechart", version = "1.5.6" }
+jgit = { module = "org.eclipse.jgit:org.eclipse.jgit", version = "7.3.0.202506031305-r" }
+jgrapht = { module = "org.jgrapht:jgrapht-core", version = "1.5.2" }
 junitJupiterApi = { module = "org.junit.jupiter:junit-jupiter-api", version.ref = "junit" }
 junitJupiterEngine = { module = "org.junit.jupiter:junit-jupiter-engine", version.ref = "junit" }
 junitJupiterParams = { module = "org.junit.jupiter:junit-jupiter-params", version.ref = "junit" }
 junitPlatformLauncher = { module = "org.junit.platform:junit-platform-launcher", version.ref = "junit" }
-jgrapht = { module = "org.jgrapht:jgrapht-core", version = "1.5.2" }
-commonsMath = { module = "org.apache.commons:commons-math3", version.ref = "commons-math3" }
-commonsLang = { module = "org.apache.commons:commons-lang3", version = "3.11" }
-commonsCollections ={ module = "org.apache.commons:commons-collections4", version = "4.4" }
 mockitoJupiter = { module = "org.mockito:mockito-junit-jupiter", version.ref = "mockito" }
-jacorb = { module = "org.jacorb:jacorb", version.ref = "jacorb" }
-jacorbOmgApi = { module = "org.jacorb:jacorb-omgapi", version.ref = "jacorb" }
-jacorbIdlCompiler = { module = "org.jacorb:jacorb-idl-compiler", version.ref = "jacorb" }
